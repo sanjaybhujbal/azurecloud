@@ -1,17 +1,202 @@
 {
-  "version": 1,
-  "runs": [{"date": "2026-12-22", "report": "report-2026-12-22.md", "selected": 0}],
-  "jobs": [
-    {"source": "indeed", "id": "8ac4144fc50ffc09", "employer": "Cognizant", "title": "Senior Azure Solution Architect – Java & Microservices", "location": "Deerfield, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "bfefa36d4ffd1b8c", "employer": "Walgreens", "title": "Principal Solutions Architect (Azure)", "location": "Deerfield, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "41e023cb41e39086", "employer": "Deloitte", "title": "Solution Architect (Azure)", "location": "Chicago, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "f29a4a8153ee6976", "employer": "Deloitte", "title": "Principal Solution Architect (Azure)", "location": "Chicago, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "a8616f05f3f5ce3c", "employer": "Cloud 9 Infosystems", "title": "Azure Solution Architect", "location": "Chicago, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "73159c1fae7526e0", "employer": "Cloud 9 Infosystems", "title": "Senior Azure Application Development Architect", "location": "Chicago, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "9803d1fc42ccfac5", "employer": "NAKA Tech", "title": "Azure Solutions Architect", "location": "Chicago, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "446cdccab39cad28", "employer": "WinWire", "title": "Azure Infrastructure Architect", "location": "Chicago, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "633854f3f79e33fc", "employer": "FAXIANIT INC", "title": "Sr Azure Cloud Architect", "location": "Warrenville, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "ebf810bb2aeec493", "employer": "Motorola Solutions", "title": "Cloud Architect, IT Systems Architecture", "location": "Chicago, IL", "status": "lead_unverified"},
-    {"source": "indeed", "id": "4742cd221e3af676", "employer": "LTM", "title": "Sr Azure Data Engineer", "location": "Lisle, IL", "status": "lead_unverified"}
-  ]
+    "version":  1,
+    "runs":  [
+                 {
+                     "date":  "2026-12-22",
+                     "report":  "report-2026-12-22.md",
+                     "selected":  0
+                 },
+                 {
+                     "date":  "2026-12-23",
+                     "source":  "dice",
+                     "report":  "dice/report-2026-12-23.md",
+                     "selected":  5
+                 }
+             ],
+    "jobs":  [
+                 {
+                     "source":  "indeed",
+                     "id":  "8ac4144fc50ffc09",
+                     "employer":  "Cognizant",
+                     "title":  "Senior Azure Solution Architect – Java \u0026 Microservices",
+                     "location":  "Deerfield, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "bfefa36d4ffd1b8c",
+                     "employer":  "Walgreens",
+                     "title":  "Principal Solutions Architect (Azure)",
+                     "location":  "Deerfield, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "41e023cb41e39086",
+                     "employer":  "Deloitte",
+                     "title":  "Solution Architect (Azure)",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "f29a4a8153ee6976",
+                     "employer":  "Deloitte",
+                     "title":  "Principal Solution Architect (Azure)",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "a8616f05f3f5ce3c",
+                     "employer":  "Cloud 9 Infosystems",
+                     "title":  "Azure Solution Architect",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "73159c1fae7526e0",
+                     "employer":  "Cloud 9 Infosystems",
+                     "title":  "Senior Azure Application Development Architect",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "9803d1fc42ccfac5",
+                     "employer":  "NAKA Tech",
+                     "title":  "Azure Solutions Architect",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "446cdccab39cad28",
+                     "employer":  "WinWire",
+                     "title":  "Azure Infrastructure Architect",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "633854f3f79e33fc",
+                     "employer":  "FAXIANIT INC",
+                     "title":  "Sr Azure Cloud Architect",
+                     "location":  "Warrenville, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "ebf810bb2aeec493",
+                     "employer":  "Motorola Solutions",
+                     "title":  "Cloud Architect, IT Systems Architecture",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "indeed",
+                     "id":  "4742cd221e3af676",
+                     "employer":  "LTM",
+                     "title":  "Sr Azure Data Engineer",
+                     "location":  "Lisle, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "05488085-7b95-47ba-968c-a516925126b7",
+                     "employer":  "CCC Information Services Inc.",
+                     "title":  "Senior Cloud Engineer - Azure",
+                     "location":  "Chicago, IL",
+                     "status":  "prepared"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "8f6d919a-7252-4a53-b14f-c024fce4d39e",
+                     "employer":  "Reveille Technologies",
+                     "title":  "IOT Lead Engineer",
+                     "location":  "Bannockburn, IL",
+                     "status":  "prepared"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "fb4fd9ee-2711-4d6c-bde2-c1f453662c62",
+                     "employer":  "Request Technology, LLC",
+                     "title":  "Senior Enterprise Infrastructure ARCHITECT - AI / Azure",
+                     "location":  "Chicago, IL",
+                     "status":  "prepared"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "39b59c52-805c-409b-9a3b-fab1d5af0831",
+                     "employer":  "Huron",
+                     "title":  "Digital Consulting Senior Manager - Azure Architect",
+                     "location":  "Chicago, IL",
+                     "status":  "prepared"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "2476389e-abb9-498f-b9b4-9a8d4e3610d0",
+                     "employer":  "Eterno Tech, Inc",
+                     "title":  "Azure AI Architect",
+                     "location":  "Chicago, IL",
+                     "status":  "prepared"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "7ed49128-9f3c-44cc-93ab-c26ee03dee6c",
+                     "employer":  "Pebal Bright Technologies LLC",
+                     "title":  "Azure ETL Engineer Synapse Analytics \u0026 Strong SQL",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "746f526c-eaa0-4d38-bf46-b2ec0916973f",
+                     "employer":  "Zion Cloud Solutions",
+                     "title":  "Azure Data Engineer CDC \u0026 Streaming",
+                     "location":  "Rosemont, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "cf6857d8-20c9-46c5-9ab0-3ee50737d159",
+                     "employer":  "Computer Task Group, Inc",
+                     "title":  "Azure Data Engineer - Databricks, ADF \u0026 Lakehouse Architecture",
+                     "location":  "Lisle, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "8d9df38f-4716-484c-9a11-bbc730e896ce",
+                     "employer":  "CoSourcing Partners",
+                     "title":  "Microsoft Azure Data Engineer - Azure Data Platform and Reporting Remediation",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "224a2864-df03-423d-b2db-1787aa67b3b2",
+                     "employer":  "Randstad Digital",
+                     "title":  "Azure SQL Database Administrator \u0026 Data Engineer",
+                     "location":  "Villa Park, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "2e48ce24-2eb8-4880-8da1-f78de629500c",
+                     "employer":  "Purple Drive Technologies LLC",
+                     "title":  "Entra ID Engineer(Azure Active Directory)",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "e9ff80f5-846f-4cc6-aaab-7a240b9eca97",
+                     "employer":  "PricewaterhouseCoopers LLP",
+                     "title":  "Senior Associate, Azure AI Engineer",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
+                 }
+             ]
 }
