@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "runs": [{"date": "2026-12-22", "report": "report-2026-12-22.md", "selected": 0}],
+  "jobs": [
+    {"source": "indeed", "id": "8ac4144fc50ffc09", "employer": "Cognizant", "title": "Senior Azure Solution Architect – Java & Microservices", "location": "Deerfield, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "bfefa36d4ffd1b8c", "employer": "Walgreens", "title": "Principal Solutions Architect (Azure)", "location": "Deerfield, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "41e023cb41e39086", "employer": "Deloitte", "title": "Solution Architect (Azure)", "location": "Chicago, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "f29a4a8153ee6976", "employer": "Deloitte", "title": "Principal Solution Architect (Azure)", "location": "Chicago, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "a8616f05f3f5ce3c", "employer": "Cloud 9 Infosystems", "title": "Azure Solution Architect", "location": "Chicago, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "73159c1fae7526e0", "employer": "Cloud 9 Infosystems", "title": "Senior Azure Application Development Architect", "location": "Chicago, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "9803d1fc42ccfac5", "employer": "NAKA Tech", "title": "Azure Solutions Architect", "location": "Chicago, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "446cdccab39cad28", "employer": "WinWire", "title": "Azure Infrastructure Architect", "location": "Chicago, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "633854f3f79e33fc", "employer": "FAXIANIT INC", "title": "Sr Azure Cloud Architect", "location": "Warrenville, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "ebf810bb2aeec493", "employer": "Motorola Solutions", "title": "Cloud Architect, IT Systems Architecture", "location": "Chicago, IL", "status": "lead_unverified"},
+    {"source": "indeed", "id": "4742cd221e3af676", "employer": "LTM", "title": "Sr Azure Data Engineer", "location": "Lisle, IL", "status": "lead_unverified"}
+  ]
+}
