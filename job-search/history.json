@@ -11,6 +11,12 @@
                      "source":  "dice",
                      "report":  "dice/report-2026-12-23.md",
                      "selected":  5
+                 },
+                 {
+                     "date":  "2026-12-24",
+                     "source":  "dice",
+                     "report":  "dice/report-2026-12-24.md",
+                     "selected":  2
                  }
              ],
     "jobs":  [
@@ -197,6 +203,22 @@
                      "title":  "Senior Associate, Azure AI Engineer",
                      "location":  "Chicago, IL",
                      "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "f9d0b54f-ecb7-455b-a276-619b382e8093",
+                     "employer":  "V-Soft Consulting Group, Inc",
+                     "title":  "Senior Azure Cloud Engineer",
+                     "location":  "Mettawa, IL",
+                     "status":  "prepared"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "0f03b1e0-2787-4c32-8046-180f99166fbe",
+                     "employer":  "ServiceNow, Inc.",
+                     "title":  "Senior Technical Architect, Infrastructure and Cloud",
+                     "location":  "Chicago, IL",
+                     "status":  "prepared"
                  }
              ]
 }
