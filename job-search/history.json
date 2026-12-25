@@ -17,6 +17,12 @@
                      "source":  "dice",
                      "report":  "dice/report-2026-12-24.md",
                      "selected":  2
+                 },
+                 {
+                     "date":  "2026-12-25",
+                     "source":  "dice",
+                     "report":  "dice/report-2026-12-25.md",
+                     "selected":  0
                  }
              ],
     "jobs":  [
@@ -219,6 +225,22 @@
                      "title":  "Senior Technical Architect, Infrastructure and Cloud",
                      "location":  "Chicago, IL",
                      "status":  "prepared"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "aec1cbbb-1ac2-4ec9-ad0c-9834ab764042",
+                     "employer":  "Accion Labs",
+                     "title":  "Solution Architect (React/Sitecore) - read, poor fit",
+                     "location":  "Evanston, IL",
+                     "status":  "lead_unverified"
+                 },
+                 {
+                     "source":  "dice",
+                     "id":  "ff0b51ff-4901-42c7-8997-8a9aa6fc2770",
+                     "employer":  "CIBC",
+                     "title":  "Sr Infrastructure Support Engineer (DBA SQL/Azure Cosmos) - read, poor fit",
+                     "location":  "Chicago, IL",
+                     "status":  "lead_unverified"
                  }
              ]
 }
